@@ -9,18 +9,18 @@ paste the original prompt here
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: you are a biology staff
+TASK: teach photosynthesis
+CONTEXT: the student is struggling in biology
+INSTRUCTIONS / CONSTRAINTS: give me 5 points,whithin 100 words, 1 real life example
+FORMAT / AUDIENCE / TONE: class 8 student
 ```
 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
+| ChatGPT | before | 5 | 4 | 3 | 5 |
+| ChatGPT | after | 5 | 5 | 4 | 3 |
 | Gemini | before |  |  |  |  |
 | Gemini | after |  |  |  |  |
 | Claude | before |  |  |  |  |
