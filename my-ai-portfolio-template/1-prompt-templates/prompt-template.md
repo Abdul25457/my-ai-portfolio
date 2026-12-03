@@ -25,8 +25,8 @@ FORMAT / AUDIENCE / TONE: class 8 student
 | Gemini | after | 2 | 5 | 5 | 3 |
 | Claude | before | 5 | 4 | 3 | 2 |
 | Claude | after | 4 | 5 | 3 | 5 |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Copilot | before | 1 | 3 | 2 | 4 |
+| Copilot | after | 5 | 4 | 2 | 5 |
 
 ## Failure observed
 
