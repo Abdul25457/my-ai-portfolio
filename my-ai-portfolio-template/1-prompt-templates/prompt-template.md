@@ -23,8 +23,8 @@ FORMAT / AUDIENCE / TONE: class 8 student
 | ChatGPT | after | 5 | 5 | 4 | 3 |
 | Gemini | before | 2 | 3 | 5 | 2 |
 | Gemini | after | 2 | 5 | 5 | 3 |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
+| Claude | before | 5 | 4 | 3 | 2 |
+| Claude | after | 4 | 5 | 3 | 5 |
 | Copilot | before |  |  |  |  |
 | Copilot | after |  |  |  |  |
 
